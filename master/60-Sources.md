@@ -2,9 +2,9 @@
 document_id: university_mathematics_de:quellenverzeichnis
 series_id: university_mathematics_de:_index
 series_part: 83
-document_version: 0.1.7
+document_version: 0.1.8
 created: '2026-11-12'
-updated: '2026-11-28'
+updated: '2026-11-29'
 title: Quellenverzeichnis
 author: Stephan Kühn
 document_type: Begleitmaterial
@@ -55,7 +55,7 @@ Die externen Quellen sind pro Kurs getrennt. Die Lektionsseiten und die Navigati
 
 7.  [M4-L4 – Wahlpflicht: Formale Verifikation, Typentheorie und Beweisassistenten](30-M04-L04.md)
     - [Lean 4 Reference Manual](https://lean-lang.org/doc/reference/latest/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematischer Bezug zur Lektion: S8: Ein winziger Lean-Beweis (Übersichts-/Metadatenseite) · Zuletzt abgerufen: 2026-11-22
-    - [Theorem Proving in Lean 4 , Kapitel zu Aussagen und Beweisen](https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematischer Bezug zur Lektion: S8: Ein winziger Lean-Beweis (Übersichts-/Metadatenseite) · Zuletzt abgerufen: 2026-11-22
+    - [Theorem Proving in Lean 4 , Kapitel zu Aussagen und Beweisen](https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematischer Bezug zur Lektion: S8: Ein winziger Lean-Beweis (Übersichts-/Metadatenseite) · Zuletzt abgerufen: 2026-11-22 · Zusätzlich verwendet in: [Einführung](10-Introduction.md)
 
 8.  [M4-L5 – Wahlpflicht: Moderne Kryptografie und Post-Quanten-Verfahren](30-M04-L05.md)
     - [NIST – FIPS 203, ML-KEM](https://csrc.nist.gov/pubs/fips/203/final){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematischer Bezug zur Lektion: S8: Aktuelle Post-Quanten-Standards: drei verschiedene Aufgaben (Publikationsübersicht; normativer Anhang nicht geprüft) · Zuletzt abgerufen: 2026-11-22
@@ -159,3 +159,8 @@ Hinweis zum bereits oben erfassten Lean-4-Verweis in [M4-L4](30-M04-L04.md): Der
 - [TU Berlin, Studienaufbau und Profilbereiche](https://www.tu.berlin/math/studienberatung/studiengaenge/masterstudiengaenge/mathematik-msc) · Vorhandener Verweis in [A6](40-A06.md) · Aktuelle Abruf- und Inhaltsprüfung nicht belegt.
 - [TU Berlin, M.Sc. Computer Science](https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/computer-science-informatik-m-sc) · Vorhandener Verweis in [A7](40-A07.md) · Aktuelle Abruf- und Inhaltsprüfung nicht belegt.
 - [TU Berlin, Mathematik M.Sc.](https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/mathematik-m-sc) · Vorhandener Verweis in [A6](40-A06.md) · Aktuelle Abruf- und Inhaltsprüfung nicht belegt.
+
+## Fachquellen der Einführung {#S3}
+
+- [University of St Andrews, MacTutor – A history of the calculus](https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/) · Geschichte der Analysis: Archimedes, Newton, Leibniz, Cauchy · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [MIT Department of Mathematics – Research](https://math.mit.edu/research/) · Reine und angewandte Mathematik, Teilgebiete · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
