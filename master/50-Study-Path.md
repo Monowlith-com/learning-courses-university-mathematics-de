@@ -100,8 +100,8 @@ Die folgende Einordnung ist ein **didaktischer Lernweg**, kein Ersatz für ein a
 
 Offizielle Modulhandbücher bzw. Studienseiten, Stand 10.11.2026. Die Zuordnung ist unsere Interpretation, keine Aussage der jeweiligen Hochschule zu diesem Lernkurs.
 
-- [Universität Bonn – Bachelorstudiengang Mathematik](https://www.mathematics.uni-bonn.de/studium/de/studiengaenge/bachelorstudiengang-mathematik){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"}
-- [Universität Bonn – Masterstudiengang Mathematik](https://www.mathematics.uni-bonn.de/studium/de/studiengaenge/masterstudiengang-mathematics){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"}
+- [Universität Bonn – Bachelorstudiengang Mathematik](https://www.mathematics.uni-bonn.de/studium/de/studiengaenge/bachelorstudiengang-mathematik){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Offizielle Studiengangsübersicht; Orientierung zur Niveaueinordnung, keine allgemeine Pflichtvorgabe · Zuletzt abgerufen: 2026-11-22
+- [Universität Bonn – Masterstudiengang Mathematik](https://www.mathematics.uni-bonn.de/studium/de/studiengaenge/masterstudiengang-mathematics){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Offizielle Studiengangsübersicht; Orientierung zur Niveaueinordnung, keine allgemeine Pflichtvorgabe · Zuletzt abgerufen: 2026-11-22
 
 ::: {#wahl-und-anwendungslektionen-v01129 .section}
 ## Weitere optionale Fachanwendungen {#S6}
